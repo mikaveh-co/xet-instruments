@@ -1,0 +1,35 @@
+name: Dictionary Watchdog
+# Runs on every change to the corpus: extracts the dictionary from the
+# paragraphs and fails the build if a term is defined two ways inside
+# one dimension. Variance across dimensions is reported, never failed.
+on:
+  push:
+    paths:
+      - 'corpus/**'
+      - 'attestations.json'
+      - 'build_dictionary.py'
+  pull_request:
+    paths:
+      - 'corpus/**'
+      - 'attestations.json'
+      - 'build_dictionary.py'
+jobs:
+  watchdog:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run the watchdog
+        run: python3 build_dictionary.py --check
+      - name: Compile the dictionary
+        run: python3 build_dictionary.py
+      - name: Upload dictionary + report
+        uses: actions/upload-artifact@v4
+        with:
+          name: negale-dictionary
+          path: |
+            dictionary.md
+            dictionary.json
+            watchdog-report.md
