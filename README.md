@@ -1,5 +1,10 @@
 # XET Instruments — the administrative architecture
 
+> **Notice — terms of the record:** These instruments are the record of the Xiaenegali
+> Ecclesial Territories, kept by Mikaveh Co. Reuse carries the source line and attribution
+> with it; the canonical record lives in the registry (the Territories' Portal), not in any
+> copy; commercial use routes through Mikaveh Co. Full terms: [LICENSE.txt](LICENSE.txt).
+
 The paper, replaced. The instruments, acts, charters, dictionary, and registries of the
 Xiaenegali Ecclesial Territories and the AIXA Institute, kept as code under Kankara audit.
 
