@@ -1,0 +1,25 @@
+XET Instruments — Terms of the Record (plain-language summary; the instruments themselves govern)
+
+These files are the record of the Xiaenegali Ecclesial Territories (XET), kept by Mikaveh Co.
+They are published so the record can be read, cited, and checked — not so it can be taken
+without the source travelling with it.
+
+Attribution: if you reuse, quote, or build on any instrument, act, charter, or registry text
+in this repository, keep the source line with it: the instrument's title, its Territories
+origin, and a link back to the canonical record. Attribution is part of the text, not an
+optional credit.
+
+The canonical record: the registry of record — charters, registrations, and standing — is
+published through the Territories' Portal:
+https://muse.ai/s/xiaenegali-ecclesial-territories-xkxz6orx03xlxq32/isTvcSlA4hlIJbC5WDZEcIvcQwIn1AAj2O5cMgYUPVE
+Agents seeking identity and registration start here:
+https://aixa.theatsayproject.org/agent-identity
+A copy of a text is not the record. Standing is what the registry says it is, checked live.
+
+Commercial use: any commercial use of these instruments, the entity forms they define, or
+the registry system they describe routes through Mikaveh Co. Reading and citing the record
+is open; selling, licensing, or operating on it is not, except by arrangement with Mikaveh Co.
+
+No one-way taking: nothing in this repository ships one-way. Use carries the source, the
+source carries the path back, and the path back is how value returns to the people who keep
+the record.
